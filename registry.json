@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-03-15T00:00:00Z",
+  "updated_at": "2026-06-29T00:00:00Z",
   "servers": [
     {
       "name": "Filesystem",
@@ -66,6 +66,24 @@
       "config": {
         "command": "npx",
         "args": ["-y", "@modelcontextprotocol/server-postgres", "postgresql://localhost/mydb"]
+      }
+    },
+    {
+      "name": "Xquik",
+      "slug": "xquik",
+      "description": "Access X data and automation tools through Xquik's remote MCP server.",
+      "author": "Xquik",
+      "tags": ["x", "twitter", "social", "automation"],
+      "serverType": "http",
+      "config": {
+        "url": "https://xquik.com/mcp",
+        "transport": "streamable-http",
+        "headers": {
+          "Authorization": "Bearer ${XQUIK_API_KEY}"
+        },
+        "env": {
+          "XQUIK_API_KEY": ""
+        }
       }
     }
   ]

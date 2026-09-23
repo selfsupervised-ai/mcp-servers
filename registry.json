@@ -7,11 +7,19 @@
       "slug": "filesystem",
       "description": "Read, write, and manage files on the local filesystem with configurable access controls.",
       "author": "Anthropic",
-      "tags": ["files", "storage", "official"],
+      "tags": [
+        "files",
+        "storage",
+        "official"
+      ],
       "serverType": "stdio",
       "config": {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/allowed/dir"]
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-filesystem",
+          "/path/to/allowed/dir"
+        ]
       }
     },
     {
@@ -19,11 +27,18 @@
       "slug": "memory",
       "description": "Knowledge graph-based persistent memory for maintaining context across sessions.",
       "author": "Anthropic",
-      "tags": ["memory", "knowledge-graph", "official"],
+      "tags": [
+        "memory",
+        "knowledge-graph",
+        "official"
+      ],
       "serverType": "stdio",
       "config": {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-memory"]
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-memory"
+        ]
       }
     },
     {
@@ -31,11 +46,18 @@
       "slug": "brave-search",
       "description": "Web and local search using the Brave Search API.",
       "author": "Anthropic",
-      "tags": ["search", "web", "official"],
+      "tags": [
+        "search",
+        "web",
+        "official"
+      ],
       "serverType": "stdio",
       "config": {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-brave-search"],
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-brave-search"
+        ],
         "env": {
           "BRAVE_API_KEY": ""
         }
@@ -46,11 +68,18 @@
       "slug": "github",
       "description": "Interact with GitHub repositories, issues, pull requests, and more.",
       "author": "Anthropic",
-      "tags": ["github", "git", "official"],
+      "tags": [
+        "github",
+        "git",
+        "official"
+      ],
       "serverType": "stdio",
       "config": {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-github"],
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-github"
+        ],
         "env": {
           "GITHUB_PERSONAL_ACCESS_TOKEN": ""
         }
@@ -61,11 +90,36 @@
       "slug": "postgres",
       "description": "Query and inspect PostgreSQL databases with read-only access by default.",
       "author": "Anthropic",
-      "tags": ["database", "sql", "postgres", "official"],
+      "tags": [
+        "database",
+        "sql",
+        "postgres",
+        "official"
+      ],
       "serverType": "stdio",
       "config": {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-postgres", "postgresql://localhost/mydb"]
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-postgres",
+          "postgresql://localhost/mydb"
+        ]
+      }
+    },
+    {
+      "name": "Statsnet",
+      "slug": "statsnet",
+      "description": "Background check any company in the world: registration, executives, courts and finances.",
+      "author": "usenetstate",
+      "tags": [
+        "business",
+        "osint",
+        "company-data",
+        "remote"
+      ],
+      "serverType": "http",
+      "config": {
+        "url": "https://statsnet.co/mcp"
       }
     }
   ]

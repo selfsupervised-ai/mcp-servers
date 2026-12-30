@@ -67,6 +67,17 @@
         "command": "npx",
         "args": ["-y", "@modelcontextprotocol/server-postgres", "postgresql://localhost/mydb"]
       }
+    },
+    {
+      "name": "Altworthy",
+      "slug": "altworthy",
+      "description": "Find alternatives to Big Tech apps and compare their owners, prices and licences using dated sources.",
+      "author": "Scheduled B.V.",
+      "tags": ["software", "search", "alternatives"],
+      "serverType": "http",
+      "config": {
+        "url": "https://altworthy.com/mcp"
+      }
     }
   ]
 }
